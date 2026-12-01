@@ -73,8 +73,10 @@ plt.show()
 ```
 
 ## Output:
+
 <img width="1112" height="807" alt="image" src="https://github.com/user-attachments/assets/a6bb5fd9-9a21-43df-b959-0bb525bb3d1a" />
 <img width="1182" height="811" alt="image" src="https://github.com/user-attachments/assets/78c2ddd2-2ef5-4ecf-ad1f-c53656fb9931" />
 <img width="1252" height="683" alt="image" src="https://github.com/user-attachments/assets/f6ccea43-700a-4b4d-803e-42901ffc685b" />
+
 ## Result:
 Thus, the program to implement the Random Forest Algorithm for predicting temperature, PM2.5 pollution level and solar radiation using environmental sensor data is written and verified using Python programming.
